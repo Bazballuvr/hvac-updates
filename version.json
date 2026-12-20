@@ -1,13 +1,10 @@
 {
-  "version": "1.2.0",
-  "date": "2026-12-13",
+  "version": "1.2.1",
+  "date": "2026-12-20",
   "notes": [
-    "Three new units: a gas hot-water boiler, a ductless mini-split heat pump on R-32 and a walk-in freezer with electric defrost.",
-    "131 service calls and 120 faults, up from 77 and 69, and a knowledge check of 67 questions.",
-    "Up next on the home screen: always your next call, and the ones worth going back to.",
-    "Seven skills, mystery calls with no notes, a daily call with a streak, and a field guide page for every fault you find.",
-    "Sharper equipment that draws faster than before.",
-    "Accuracy review: readings, procedures and calls checked and corrected on every unit.",
+    "Knowledge check exam prep: 149 questions, up from 67, with NATE-style and EPA 608-style practice.",
+    "Pick a topic: core electrical and safety, air conditioning and heat pumps, gas heat and boilers, commercial refrigeration, or EPA 608-style (Core, Type I, II and III). Or mix them all.",
+    "After each answer: the explanation and the topic it belongs to. Your results report shows the topic of every knowledge check.",
     "Your progress carries over: save the new file over the old one."
   ]
 }
