@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1",
-  "date": "2026-12-20",
+  "version": "1.2.2",
+  "date": "2026-12-21",
   "notes": [
-    "Knowledge check exam prep: 149 questions, up from 67, with NATE-style and EPA 608-style practice.",
-    "Pick a topic: core electrical and safety, air conditioning and heat pumps, gas heat and boilers, commercial refrigeration, or EPA 608-style (Core, Type I, II and III). Or mix them all.",
-    "After each answer: the explanation and the topic it belongs to. Your results report shows the topic of every knowledge check.",
+    "Lab computer mode and student profiles: each student on a shared computer keeps their own progress, or plays as a Guest.",
+    "Reports take a Student ID, class and instructor. The CSV adds them, hints used, wasted parts and a verification code.",
+    "Instructors: Combine student files now checks each file's verification code, flags edits, and counts repeated results once.",
     "Your progress carries over: save the new file over the old one."
   ]
 }
