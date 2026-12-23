@@ -1,10 +1,13 @@
 {
-  "version": "1.2.2",
-  "date": "2026-12-21",
+  "version": "1.2.3",
+  "date": "2026-12-22",
   "notes": [
-    "Lab computer mode and student profiles: each student on a shared computer keeps their own progress, or plays as a Guest.",
-    "Reports take a Student ID, class and instructor. The CSV adds them, hints used, wasted parts and a verification code.",
-    "Instructors: Combine student files now checks each file's verification code, flags edits, and counts repeated results once.",
+    "New look: all ten units are rebuilt in much finer detail, from cabinets and coils to control boards, wiring and valves.",
+    "Every part now shows clearly in its own close-up, and you can look at each unit from any side or from above.",
+    "Better lighting and fuller surroundings: yards, rooftops, basements and kitchens. The test gear and menus are redone to match.",
+    "With the gauges on, the view of the service ports now shows the ports and the dials together.",
+    "There is more to draw now, so a unit takes a moment longer to open the first time. If the view stutters, set Graphics to Low in Settings.",
+    "The training is unchanged: the same calls, faults, readings and scoring.",
     "Your progress carries over: save the new file over the old one."
   ]
 }
